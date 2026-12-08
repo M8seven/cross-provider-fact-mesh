@@ -147,7 +147,7 @@ This is distinct from:
 
 ## 5. Empirical Observations
 
-In production testing (March 2026, OneAnswerAI v2.0):
+In testing on the OneAnswerAI backend (March 2026):
 
 **Without CPFM:**
 > "Lo zio Junior spara a Tony nella sesta stagione. L'episodio esatto non è confermato dalle fonti disponibili."
@@ -184,7 +184,7 @@ The bilingual approach (English + Italian) demonstrates the pattern for multilin
 
 Cross-Provider Fact Mesh demonstrates that multi-provider LLM systems contain an untapped verification signal that can be exploited at zero marginal cost. By formalizing inter-provider agreement patterns through deterministic extraction and scoring, CPFM provides structured factual guidance to fusion models without the latency and cost penalties of existing verification approaches.
 
-This defensive publication establishes prior art for the method described herein, effective March 17, 2026, as implemented in OneAnswerAI v2.0 production systems.
+This defensive publication establishes prior art for the method described herein, effective March 17, 2026, as implemented in the OneAnswerAI backend.
 
 ---
 
@@ -196,7 +196,7 @@ This defensive publication establishes prior art for the method described herein
   author={Paulon, Valentino},
   year={2026},
   month={March},
-  note={Defensive Publication. Implementation: OneAnswerAI v2.0},
+  note={Defensive Publication. Implementation: OneAnswerAI backend, March 2026},
   url={https://github.com/M8seven/cross-provider-fact-mesh}
 }
 ```
