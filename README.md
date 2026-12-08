@@ -8,7 +8,7 @@
 **Date:** March 17, 2026
 **DOI:** [10.5281/zenodo.19061105](https://doi.org/10.5281/zenodo.19061105)
 **Affiliation:** OneAnswerAI (independent)
-**Implementation:** Production since March 2026 in OneAnswerAI v2.0
+**Implementation:** First implemented on March 17, 2026 in the OneAnswerAI backend, where it annotates the fusion prompt for factual questions
 
 ---
 
